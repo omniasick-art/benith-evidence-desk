@@ -1,0 +1,1 @@
+{"name":"benith-evidence-room","version":"1.0.0","type":"module","private":true,"scripts":{"start":"node src/node.mjs","test":"node --test","build":"node scripts/bundle.mjs"},"engines":{"node":">=20"}}
